@@ -12,6 +12,7 @@ cask "knobby" do
     strategy :github_latest
   end
 
+  auto_updates true
   depends_on macos: :tahoe
 
   app "Knobby.app"
@@ -19,6 +20,8 @@ cask "knobby" do
   uninstall quit: "com.roeybiran.Knobby"
 
   zap trash: [
+    "~/Library/Caches/com.roeybiran.Knobby",
+    "~/Library/HTTPStorages/com.roeybiran.Knobby",
     "~/Library/Preferences/com.roeybiran.Knobby.plist",
     "~/Library/Saved Application State/com.roeybiran.Knobby.savedState",
   ]
