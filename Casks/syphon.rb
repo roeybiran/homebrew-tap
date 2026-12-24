@@ -1,6 +1,6 @@
 cask "syphon" do
-  version "1.10"
-  sha256 "4f18dd56d7496a18b8bf2c80248940557c1eee6764334f6d581a4e8f8fa98919"
+  version "1.13"
+  sha256 "42a428a6cad71987499225494d53782f3117055ee879fff5163b71cf95942f54"
 
   url "https://www.syphonapp.com/Syphon%20#{version}.dmg"
   name "Syphon"
@@ -13,7 +13,7 @@ cask "syphon" do
   end
 
   auto_updates true
-  depends_on macos: :sonoma
+  depends_on macos: :sequoia
 
   app "Syphon.app"
 
