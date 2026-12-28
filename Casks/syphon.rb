@@ -1,6 +1,6 @@
 cask "syphon" do
-  version "1.13"
-  sha256 "42a428a6cad71987499225494d53782f3117055ee879fff5163b71cf95942f54"
+  version "1.14"
+  sha256 "be58e5dde7a950d94af0ed8117455eda1c57927a35ce9f01d4c31345142fd2ac"
 
   url "https://www.syphonapp.com/Syphon%20#{version}.dmg"
   name "Syphon"
