@@ -1,6 +1,6 @@
 cask "knobby" do
-  version "1.9"
-  sha256 "86fa54c4d8454cdd8c8111abff09b8a69c96e468dc17247f0a117edff79693b4"
+  version "1.9.1"
+  sha256 "b3ec2a7cd73d0c51cb712add31a93a42a230a10c4326b2960bf1bd5ae662872c"
 
   url "https://github.com/roeybiran/Knobby/releases/download/v#{version}/Knobby.#{version}.dmg"
   name "Knobby"
