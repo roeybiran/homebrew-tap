@@ -3,6 +3,7 @@
 ## Install
 
 ```sh
+brew install --cask roeybiran/tap/dialogsplus
 brew install --cask roeybiran/tap/knobby
 brew install --cask roeybiran/tap/syphon
 ```
@@ -13,6 +14,7 @@ In a `Brewfile`:
 
 ```ruby
 tap "roeybiran/tap"
+cask "dialogsplus"
 cask "knobby"
 cask "syphon"
 ```
@@ -21,6 +23,7 @@ cask "syphon"
 
 | Cask | Description |
 | ---- | ----------- |
+| [dialogsplus](https://github.com/roeybiran/DialogsPlus) | Enhancements for Open & Save dialogs |
 | [knobby](https://github.com/roeybiran/Knobby) | Control volume and screen brightness with Vim key bindings |
 | [syphon](https://www.syphonapp.com/) | Application and window switcher |
 
