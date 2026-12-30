@@ -1,6 +1,6 @@
 cask "dialogsplus" do
-  version "0.1"
-  sha256 :no_check
+  version "1.0"
+  sha256 "0a0d318942a93fae7497305489a91ef077ba422606b026d20a4b402325f8fdc0"
 
   url "https://github.com/roeybiran/DialogsPlus/releases/download/v#{version}/DialogsPlus.#{version}.dmg"
   name "DialogsPlus"
